@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mes projets | TALC.DEV</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Présentation générale */
+        .projects-section {
+            padding: 60px 7%;
+            min-height: 80vh;
+        }
+
+        .projects-intro {
+            text-align: center;
+            color: var(--muted);
+            max-width: 650px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+        }
+
+        /* Image principale */
+        .projects-banner {
+            max-width: 1100px;
+            height: 350px;
+            margin: 0 auto 55px;
+            overflow: hidden;
+            border-radius: 20px;
+            border: 1px solid rgba(139, 92, 246, 0.4);
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.18);
+        }
+
+        .projects-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Grille des projets */
+        .projects-grid {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        /* Cartes */
+        .project-card {
+            background: var(--surface);
+            border: 1px solid rgba(139, 92, 246, 0.2);
+            border-radius: 16px;
+            padding: 25px;
+            transition: transform 0.3s ease,
+                        border-color 0.3s ease,
+                        box-shadow 0.3s ease;
+            overflow: hidden;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary);
+            box-shadow: 0 8px 30px rgba(139, 92, 246, 0.18);
+        }
+
+        /* Images des projets */
+        .project-image {
+            width: 100%;
+            height: 180px;
+            display: block;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 22px;
+            transition: transform 0.4s ease;
+        }
+
+        .project-card:hover .project-image {
+            transform: scale(1.03);
+        }
+
+        .project-number {
+            color: var(--secondary);
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .project-card h2 {
+            color: var(--primary);
+            font-size: 21px;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: var(--muted);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .project-tech {
+            color: var(--secondary);
+            font-size: 13px;
+            margin: 20px 0;
+            line-height: 1.8;
+        }
+
+        .project-status {
+            color: #a78bfa;
+            font-size: 13px;
+            border-top: 1px solid rgba(139, 92, 246, 0.2);
+            padding-top: 15px;
+            margin-top: 15px;
+        }
+
+        /* Adaptation aux tablettes */
+        @media (max-width: 850px) {
+            .projects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Adaptation aux téléphones */
+        @media (max-width: 600px) {
+            .projects-section {
+                padding: 40px 6%;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+
+            .projects-banner {
+                height: 220px;
+                margin-bottom: 35px;
+            }
+
+            .project-card {
+                padding: 22px;
+            }
+
+            .project-image {
+                height: 190px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Barre de navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">TALC.DEV</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="projets.html" class="active">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+
+        <section class="projects-section">
+
+            <h1 class="section-title">Mes projets</h1>
+
+            <p class="projects-intro">
+                Chaque projet représente une occasion
+                d'expérimenter, d'apprendre et de progresser.
+            </p>
+
+            <!-- Image de présentation -->
+            <div class="projects-banner">
+                <img
+                    src="assets/talc-projets.jpg"
+                    alt="Environnement de travail numérique"
+                >
+            </div>
+
+            <!-- Liste des projets -->
+            <div class="projects-grid">
+
+                <!-- Projet 1 : Site vitrine -->
+                <article class="project-card">
+
+                    <img
+                        src="assets/site-vitrine.jpg"
+                        alt="Illustration du site vitrine informatique"
+                        class="project-image"
+                    >
+
+                    <div class="project-number">01 / PROJET WEB</div>
+
+                    <h2>Site vitrine informatique</h2>
+
+                    <p>
+                        Un site web conçu pour présenter des
+                        services informatiques, leurs activités
+                        et les informations destinées aux visiteurs.
+                    </p>
+
+                    <div class="project-tech">
+                        HTML5 · CSS3 · JavaScript
+                    </div>
+
+                    <div class="project-status">
+                        Projet réalisé
+                    </div>
+
+                </article>
+
+                <!-- Projet 2 : Application MoMo -->
+                <article class="project-card">
+
+                    <img
+                        src="assets/momo.jpg"
+                        alt="Illustration du service Mobile Money"
+                        class="project-image"
+                    >
+
+                    <div class="project-number">02 / APPLICATION</div>
+
+                    <h2>Application MoMo</h2>
+
+                    <p>
+                        Une application en console permettant
+                        de gérer des comptes, des transferts,
+                        des achats de crédit et différentes
+                        opérations à travers un système de menu.
+                    </p>
+
+                    <div class="project-tech">
+                        Python · POO · Fichiers TXT
+                    </div>
+
+                    <div class="project-status">
+                        Projet réalisé
+                    </div>
+
+                </article>
+
+                <!-- Projet 3 : INIGMA -->
+                <article class="project-card">
+
+                    <img
+                        src="assets/inigma.jpg"
+                        alt="Illustration romantique du projet INIGMA"
+                        class="project-image"
+                    >
+
+                    <div class="project-number">03 / PROJET CRÉATIF</div>
+
+                    <h2>INIGMA</h2>
+
+                    <p>
+                        Une expérience visuelle autour des
+                        proverbes d'amour, associant des images
+                        symboliques et une ambiance musicale.
+                    </p>
+
+                    <div class="project-tech">
+                        HTML5 · CSS3
+                    </div>
+
+                    <div class="project-status">
+                        Projet expérimental réalisé avec
+                        l'assistance d'une IA
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>© 2026 TALC.DEV - Tous droits réservés.</p>
+        <p>Apprendre aujourd'hui, construire demain.</p>
+    </footer>
+
+</body>
+</html>
